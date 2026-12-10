@@ -1,0 +1,4 @@
+# -*- coding: utf-8 -*-
+# 依赖说明
+# 本应用主要使用 Python 标准库，无额外第三方依赖
+# 打包时需要 PyInstaller
