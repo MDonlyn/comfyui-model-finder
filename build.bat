@@ -42,10 +42,6 @@ python -m PyInstaller ^
     --onefile ^
     --windowed ^
     --name "ComfyUIModelFinder" ^
-    --add-data "scanner.py;." ^
-    --add-data "searcher.py;." ^
-    --add-data "github_search.py;." ^
-    --add-data "app.py;." ^
     gui.py
 
 if errorlevel 1 (

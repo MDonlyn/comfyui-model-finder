@@ -32,6 +32,7 @@ model_index.json
 config.json
 test_*.json
 test_comfyui/
+testfake/
 
 # Temp
 *.log
