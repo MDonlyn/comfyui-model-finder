@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.manifest
+
+# Virtual environments
+venv/
+build_env/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# App data
+model_index.json
+config.json
+test_*.json
+test_comfyui/
+
+# Temp
+*.log
+.tmp/
